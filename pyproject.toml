@@ -1,0 +1,11 @@
+[project]
+name = "langsmith-api-models"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langsmith>=0.7.22",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.0",
+]
